@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Apology 💌</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: "Comic Sans MS", "Poppins", cursive;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ffe6eb, #fbc2eb, #a6c1ee);
+  }
+
+  section {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.8s ease;
+  }
+
+  section:target {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  /* First page visible by default */
+  #page1 {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .card {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  }
+
+  h1 {
+    color: #ff4d6d;
+    font-size: 2.4rem;
+  }
+
+  p {
+    font-size: 1.2rem;
+    color: #555;
+  }
+
+  .btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff758c, #ff7eb3);
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: transform 0.2s;
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+  }
+
+  /* 🐱 CAT ANIMATION (AUTO) */
+  .cats {
+    position: relative;
+    height: 120px;
+    margin: 20px 0;
+  }
+
+  .cat {
+    font-size: 4rem;
+    position: absolute;
+    animation: hug 3s ease forwards;
+  }
+
+  .cat.left {
+    left: 0;
+  }
+
+  .cat.right {
+    right: 0;
+  }
+
+  @keyframes hug {
+    to {
+      left: 35%;
+      right: 35%;
+    }
+  }
+
+  .hug-text {
+    color: #ff4d6d;
+    font-size: 1.3rem;
+    margin-top: 10px;
+    animation: fadeIn 2s ease forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+</style>
+</head>
+
+<body>
+
+<!-- 💌 PAGE 1 -->
+<section id="page1">
+  <div class="card">
+    <h1>This is an Apology Letter 💌</h1>
+    <p>
+      I know I made mistakes,<br>
+      and I’m truly sorry for hurting you.<br><br>
+      Please go ahead 💗
+    </p>
+    <a href="#page2" class="btn">Open My Heart 🥺</a>
+  </div>
+</section>
+
+<!-- 🐱 PAGE 2 -->
+<section id="page2">
+  <div class="card">
+    <h1>I'm Sorry 🐱💖</h1>
+    <p>
+      Please forgive me.<br>
+      I really care about you 💕
+    </p>
+
+    <div class="cats">
+      <div class="cat left">🐱</div>
+      <div class="cat right">🐱</div>
+    </div>
+
+    <div class="hug-text">Kitty Hug 🐱🤗💖</div>
+
+    <a href="#page1" class="btn">Read Again 💌</a>
+  </div>
+</section>
+
+</body>
+</html>
